@@ -1,0 +1,5 @@
+line-editor
+line-editor.exe
+*.o
+*.obj
+notes.txt
